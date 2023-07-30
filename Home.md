@@ -1,0 +1,2 @@
+# Welcome to the Java-CMS wiki!
+This is a Student Complaint Management System (CMS), where it allows students to lodge a complaint/issue to be resolved. This project was developed to explore the core aspects of Java SE development such as OOP, Multithreading, JDBC, Exception handling etc..
